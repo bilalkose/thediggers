@@ -425,3 +425,13 @@ table.t th{background:var(--yellow);font-family:var(--head);font-weight:600}
 .plan-photo figcaption{font-size:13px;color:#9fb0d4;margin-top:8px}
 .plan-photo + .plan-draw{min-height:220px}
 @media(min-width:861px){.plans{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+
+/* ---- v3.5: all packages as wide photo cards ---- */
+.plans{display:flex;flex-direction:column;gap:26px}
+.plan.wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center;margin-top:0}
+.plan.wide.challenge{margin-top:26px}
+.plan.wide .ch-photo img{aspect-ratio:4/3;object-fit:cover}
+.plan.wide .price{margin:4px 0 18px}
+@media(min-width:861px){.plan.wide.flip .ch-photo{order:2}}
+@media(max-width:860px){.plan.wide{grid-template-columns:1fr;gap:20px}}
+.plan .ch-tag{color:#13203d}
