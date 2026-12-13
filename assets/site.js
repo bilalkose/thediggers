@@ -43,7 +43,7 @@
       a.addEventListener('click', function () { pick(pkgSel, a.getAttribute('data-pkg')); });
     });
     // Links from other pages: /?event=corporate#book or /?package=grand#book
-    var pkgs = { 'compact': 'Compact Site (3 x 4 m)', 'grand': 'Grand Site (4 x 6 m)' };
+    var pkgs = { 'compact': 'Compact Site (3 x 4 m)', 'grand': 'Grand Site (4 x 6 m)', 'challenge': 'Team Challenge (10 to 20 people)' };
     var events = {
       'birthday': 'Birthday party', 'corporate': 'Corporate event or Christmas party',
       'wedding': 'Wedding', 'festival': 'School fair, festival or community event'
