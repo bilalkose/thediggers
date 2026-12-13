@@ -418,3 +418,10 @@ table.t th{background:var(--yellow);font-family:var(--head);font-weight:600}
 .ch-tag{display:inline-block;align-self:flex-start;background:var(--yellow);color:var(--navy);font-weight:800;font-size:14px;padding:5px 12px;border-radius:999px;margin:0 0 12px !important}
 .plan.challenge .price{margin:4px 0 18px}
 @media(max-width:860px){.plan.challenge{grid-template-columns:1fr;gap:20px}}
+
+/* ---- v3.4: package photos ---- */
+.plan-photo{margin:0 0 16px}
+.plan-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.plan-photo figcaption{font-size:13px;color:#9fb0d4;margin-top:8px}
+.plan-photo + .plan-draw{min-height:220px}
+@media(min-width:861px){.plans{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
