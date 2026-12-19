@@ -435,3 +435,5 @@ table.t th{background:var(--yellow);font-family:var(--head);font-weight:600}
 @media(min-width:861px){.plan.wide.flip .ch-photo{order:2}}
 @media(max-width:860px){.plan.wide{grid-template-columns:1fr;gap:20px}}
 .plan .ch-tag{color:#13203d}
+.reviews-more{margin-top:22px;font-size:16px}
+.reviews-more a{font-weight:700}
